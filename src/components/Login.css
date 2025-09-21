@@ -1,0 +1,29 @@
+.loginPage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+}
+
+.loginContainer {
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    width: 400px;
+    gap: 10px;
+    padding: 0px 40px;
+    box-shadow: 5px 6px 15px -5px #777777;
+}
+
+.loginText {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.loginContainer button {
+    cursor: pointer;
+    width: 150px; 
+    margin: 0 auto; 
+}
